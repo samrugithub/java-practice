@@ -3,7 +3,8 @@ public class P56 {
     public static void main(String args[])
     {
         Scanner sc =new Scanner(System.in);
-    System.out.println("enter size");
+    System.out.println
+    ("enter size");
     int size=sc.nextInt();
     String arr[]= new String[size];
     int tollength=0;
